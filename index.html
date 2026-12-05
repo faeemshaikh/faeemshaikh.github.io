@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faeem Shaikh — Senior Software Engineer</title>
+    <meta
+      name="description"
+      content="Senior Software Engineer with 10+ years building distributed systems, cloud platforms, and agentic AI workflows across Google, Microsoft, Pure Storage, VMware, and Mentor Graphics."
+    />
+    <meta property="og:title" content="Faeem Shaikh — Senior Software Engineer" />
+    <meta
+      property="og:description"
+      content="10+ years building distributed systems, cloud platforms, and agentic AI workflows across Google, Microsoft, Pure Storage, VMware, and Mentor Graphics."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://faeemshaikh.github.io" />
+    <link rel="canonical" href="https://faeemshaikh.github.io" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('faeem-portfolio-theme');
+          if (stored === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAFAFB] text-[#111318] dark:bg-[#08090B] dark:text-[#F4F5F7] antialiased selection:bg-blue-600/20 selection:text-blue-600 dark:selection:bg-blue-500/30 dark:selection:text-blue-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
